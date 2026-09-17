@@ -1,5 +1,7 @@
 # Jungle FPS: Operation Predator Hunt
 
+> Part of [`others`](https://github.com/mishraabhishek1218/others) — hobby projects and client work outside the two labs.
+
 A browser-based 3D first-person shooter — no install, just open it and play.
 
 > Personal hobby project — see [LICENSE.md](./LICENSE.md) for terms.
